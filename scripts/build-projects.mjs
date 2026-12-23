@@ -52,7 +52,7 @@ export const PROJECT_GROUPS = [
 				logoFit: "bleed",
 				line: "Keep the WhatsApp chats you choose on your own computer, and let your AI agents read and reply.",
 				status: "live",
-				statusText: "Live · desktop",
+				statusText: "Live · desktop app",
 				linkText: "Visit",
 			},
 		],
