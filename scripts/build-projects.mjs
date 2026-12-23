@@ -53,7 +53,7 @@ export const PROJECT_GROUPS = [
 				line: "Keep the WhatsApp chats you choose on your own computer, and let your AI agents read and reply.",
 				status: "live",
 				statusText: "Live · desktop",
-				linkText: "Download",
+				linkText: "Visit",
 			},
 		],
 	},
