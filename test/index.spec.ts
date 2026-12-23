@@ -27,7 +27,7 @@ describe("projects page", () => {
 		expect(response.status).toBe(200);
 		const html = await response.text();
 		const names = [...html.matchAll(/<h3 class="project-name">([^<]+)<\/h3>/g)].map((match) => match[1]);
-		expect(names).toEqual(["orob", "Thrive Ever", "wasync", "Aaroha Academy", "Bilkool Ezee"]);
+		expect(names).toEqual(["orob", "Thrive Ever", "Watsagent", "Aaroha Academy", "Bilkool Ezee"]);
 		expect(html).toContain("Apps for everyone");
 		expect(html).toContain("Built for businesses");
 	});
@@ -60,7 +60,7 @@ describe("about page", () => {
 		const section = html.slice(html.indexOf("<!-- apps:start"), html.indexOf("<!-- apps:end -->"));
 		expect(section).toContain("Apps I’ve built");
 		const names = [...section.matchAll(/<h3 class="project-name">([^<]+)<\/h3>/g)].map((match) => match[1]);
-		expect(names).toEqual(["orob", "Thrive Ever", "wasync"]);
+		expect(names).toEqual(["orob", "Thrive Ever", "Watsagent"]);
 		expect(section).toContain('href="/projects/"');
 	});
 });
